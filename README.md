@@ -11,10 +11,16 @@
 | | |
 |---|---|
 | 🪟 **windows 10 / 11** | **[grab the latest installer](../../releases/latest)** and run `TopiShot-Setup-….exe` |
-| 🐧 **linux** | coming soon (mint first) |
+| 🐧 **linux mint / ubuntu** | **[grab the latest .deb](../../releases/latest)**, double-click it and hit install |
 
 ### windows might warn you
 first time you run the installer windows will probably say **"Windows protected your PC"**. that's just cuz i didn't pay windows for a certificate cuz its very expensive holy bro 100 bucks?? Anyway, hit **More info** > **Run anyway** and you're good. you only need to do this once, updates install by themselves after that
+
+### linux stuff
+- made for linux mint (cinnamon) but should work on ubuntu and the ones based on it too
+- mint already uses print screen for its own screenshot thing, so the first time topishot asks if it can have it. say yes and if u want mint's one back? **System Settings > Keyboard > Shortcuts**
+- updates ask for your password cuz installing stuff on linux needs it
+- screenshots go in `Pictures/TopiShot`, uninstall with `sudo apt remove topishot`
 
 ## what it does
 - **print screen** opens it. drag to grab a part of the screen, or just click to grab the whole monitor
